@@ -17,9 +17,26 @@ const scrollToServices = () => {
 const Hero = () => (
     <section className="w-full min-h-screen" style={gridBg}>
         <div className="flex flex-col items-center justify-center gap-8 md:gap-10 pt-20">
-            <h1 className="text-[2.2rem] sm:text-[2.8rem] md:text-[4rem] leading-none text-center">
-                Real estate&apos;s more <br />
-                trusted energy partner
+            <h1
+                className="
+                    text-3xl
+                    sm:text-4xl
+                    md:text-5xl
+                    lg:text-6xl
+                    xl:text-7xl
+                    font-semibold
+                    leading-tight
+                    text-center
+                    px-2
+                "
+                style={{
+                    lineHeight: '1.1',
+                    wordBreak: 'break-word'
+                }}
+            >
+                Building the Systems That Power,
+                <br className="hidden xs:block" />
+                Cool, and Protect Your World
             </h1>
             <div className="mt-6 flex flex-col items-center">
                 <p className="text-base sm:text-lg md:text-xl text-center">

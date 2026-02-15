@@ -23,7 +23,7 @@ const contactDetails = [
     },
     {
         icon: <MdLocationPin className="w-5 h-5 text-[#E2F89B]" />,
-        text: "[Your City / Region]"
+        text: "Sun city kota Region rajasthan"
     }
 ];
 
