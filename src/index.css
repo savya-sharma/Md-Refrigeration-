@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: 'light';
+    src: url(../public/fonts/font1.ttf);
+}
+
+:root {
+    --font-light: 'light';
+}
+
+html,
+body {
+    font-family: var(--font-light);
+}
